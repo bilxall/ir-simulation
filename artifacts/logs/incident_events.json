@@ -1,0 +1,2259 @@
+{
+  "events": [
+    {
+      "TimeCreated": "2025-05-14T09:30:00",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:03.017530",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.39",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:08",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:13.041640",
+      "EventID": 4624,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.44",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:13.156404",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.44",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:16",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:24",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:32",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:35.949796",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.34",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:37.942865",
+      "EventID": 4768,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.39",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:40",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:45.695798",
+      "EventID": 4688,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.39",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:48",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:56",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:30:56.361393",
+      "EventID": 4624,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.22",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:01.721467",
+      "EventID": 4688,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.50",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:04",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:04.387356",
+      "EventID": 4624,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.32",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:10.809915",
+      "EventID": 4688,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.18",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:12",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:20",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:28",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:35.929866",
+      "EventID": 4624,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.35",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:36",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:39.200290",
+      "EventID": 4634,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.41",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:44",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:50.555691",
+      "EventID": 4768,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.25",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:52",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:31:52.441449",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.34",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:00",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:06.424026",
+      "EventID": 4768,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.26",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:08",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:11.173336",
+      "EventID": 4634,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.48",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:12.056115",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.37",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:16",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:23.911070",
+      "EventID": 4768,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.19",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:24",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:31.333877",
+      "EventID": 4624,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.24",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:32",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:40",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:48",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:54.095121",
+      "EventID": 4688,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.27",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:56",
+      "EventID": 4625,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Brute force attempt"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:32:56.744778",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.38",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:33:05.236588",
+      "EventID": 4768,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.40",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:33:09.929668",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.44",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:33:10",
+      "EventID": 4624,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Attacker gained access"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:33:20.364808",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.39",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:33:22.498756",
+      "EventID": 4634,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.42",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:33:23.797714",
+      "EventID": 4768,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.21",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:33:28.876618",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.25",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:33:33.335284",
+      "EventID": 4634,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.17",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:33:37.671300",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.15",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:33:39.145662",
+      "EventID": 4768,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.48",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:33:40.845565",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.43",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:33:52.291905",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.46",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:34:11.218161",
+      "EventID": 4624,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.18",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:34:18.109139",
+      "EventID": 4624,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.40",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:34:28.576130",
+      "EventID": 4768,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.49",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:34:37.661688",
+      "EventID": 4634,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.29",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:34:38.372711",
+      "EventID": 4768,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.38",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:34:38.475542",
+      "EventID": 4688,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.44",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:34:56.967790",
+      "EventID": 4688,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.27",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:34:59.181961",
+      "EventID": 4768,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.15",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:35:02.938496",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.47",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:35:10",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Windows\\System32\\whoami.exe",
+      "_note": "Discovery command"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:35:26.793329",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.22",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:35:26.987424",
+      "EventID": 4768,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.30",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:35:28.678340",
+      "EventID": 4688,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.15",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:35:32.087983",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.28",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:35:35.233234",
+      "EventID": 4634,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.15",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:35:40",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Windows\\System32\\ipconfig.exe",
+      "_note": "Discovery command"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:35:44.701487",
+      "EventID": 4624,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.15",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:35:50.137514",
+      "EventID": 4688,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.34",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:35:50.877520",
+      "EventID": 4634,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.50",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:35:59.758118",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.31",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:36:04.218839",
+      "EventID": 4688,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.39",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:36:07.838252",
+      "EventID": 4768,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.35",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:36:10",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Windows\\System32\\net.exe",
+      "_note": "Discovery command"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:36:11.280581",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.25",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:36:11.860318",
+      "EventID": 4634,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.39",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:36:22.794855",
+      "EventID": 4768,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.25",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:36:26.746364",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.42",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:36:29.163044",
+      "EventID": 4688,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.33",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:36:35.974577",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.47",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:36:36.198185",
+      "EventID": 4624,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.28",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:36:40",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Windows\\System32\\net.exe",
+      "_note": "Discovery command"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:36:50.900180",
+      "EventID": 4634,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.10",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:36:56.294386",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.46",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:37:03.066244",
+      "EventID": 4768,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.18",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:37:06.110418",
+      "EventID": 4768,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.16",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:37:10",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Windows\\System32\\nltest.exe",
+      "_note": "Discovery command"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:37:20.324020",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.35",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:37:31.250217",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.15",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:37:39.566732",
+      "EventID": 4624,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.32",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:37:40",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Windows\\System32\\ping.exe",
+      "_note": "Discovery command"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:37:46.631751",
+      "EventID": 4624,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.31",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:37:53.319787",
+      "EventID": 4634,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.24",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:37:55.023648",
+      "EventID": 4624,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.22",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:38:03.961956",
+      "EventID": 4688,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.48",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:38:09.521794",
+      "EventID": 4634,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.11",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:38:10",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Windows\\System32\\tasklist.exe",
+      "_note": "Discovery command"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:38:22.571133",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.26",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:38:26.491103",
+      "EventID": 4768,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.13",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:38:38.799227",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.36",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:38:40",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Windows\\System32\\systeminfo.exe",
+      "_note": "Discovery command"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:38:48.094076",
+      "EventID": 4688,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.25",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:38:50.585026",
+      "EventID": 4624,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.30",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:38:58.674236",
+      "EventID": 4768,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.26",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:38:59.273607",
+      "EventID": 4634,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.12",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:39:20.990419",
+      "EventID": 4624,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.50",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:39:26.161580",
+      "EventID": 4634,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.47",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:39:28.505236",
+      "EventID": 4624,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.28",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:39:31.362240",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.33",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:00",
+      "EventID": 4672,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 3,
+      "_note": "Special privileges assigned \u2014 possible token impersonation"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:06.932762",
+      "EventID": 4688,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.19",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:09.804290",
+      "EventID": 4688,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.25",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:15.821631",
+      "EventID": 4688,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.27",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:18.421697",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.29",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:20",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Windows\\System32\\cmd.exe",
+      "_note": "Elevated shell spawned"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:22.574204",
+      "EventID": 4634,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.16",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:24.279057",
+      "EventID": 4634,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.38",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:25.166350",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.31",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:28.058967",
+      "EventID": 4768,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.27",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:36.700439",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.34",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:39.046556",
+      "EventID": 4768,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.45",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:42.392594",
+      "EventID": 4688,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.25",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:43.194832",
+      "EventID": 4624,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.15",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:50",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "_note": "PowerShell execution \u2014 possible bypass"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:51.047577",
+      "EventID": 4688,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.20",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:57.286841",
+      "EventID": 4688,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.49",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:58.429571",
+      "EventID": 4624,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.24",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:40:58.701153",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.21",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:41:05.395329",
+      "EventID": 4634,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.43",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:41:07.503924",
+      "EventID": 4634,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.42",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:41:19.897576",
+      "EventID": 4634,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.13",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:41:19.898791",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.35",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:41:20.386649",
+      "EventID": 4624,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.18",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:41:31.313307",
+      "EventID": 4624,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.12",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:41:33.656629",
+      "EventID": 4768,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.12",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:42:07.888488",
+      "EventID": 4634,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.37",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:42:39.655597",
+      "EventID": 4768,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.23",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:42:40",
+      "EventID": 4624,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 3,
+      "_note": "Lateral movement to WS-HR03"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:42:42.387330",
+      "EventID": 4634,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.19",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:42:48.907495",
+      "EventID": 4688,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.41",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:42:50",
+      "EventID": 4648,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 3,
+      "_note": "Explicit credential use"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:42:53.151973",
+      "EventID": 4624,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.17",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:42:53.535135",
+      "EventID": 4768,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.12",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:42:54.862137",
+      "EventID": 4688,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.45",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:43:32.825627",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.16",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:43:37.141205",
+      "EventID": 4688,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.23",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:43:58.522418",
+      "EventID": 4768,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.17",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:44:09.890997",
+      "EventID": 4688,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.50",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:44:13.483277",
+      "EventID": 4624,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.50",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:44:15.783562",
+      "EventID": 4624,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.36",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:44:40",
+      "EventID": 4624,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 3,
+      "_note": "Lateral movement to SERVER-FILE02"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:44:48.698607",
+      "EventID": 4768,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.40",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:44:50",
+      "EventID": 4648,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 3,
+      "_note": "Explicit credential use"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:44:55.197518",
+      "EventID": 4624,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.25",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:45:06.793564",
+      "EventID": 4634,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.28",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:45:13.002852",
+      "EventID": 4624,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.25",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:45:18.481216",
+      "EventID": 4624,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.37",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:45:20.724541",
+      "EventID": 4768,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.13",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:45:24.599392",
+      "EventID": 4634,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.21",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:45:25.768646",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.24",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:45:29.395371",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.25",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:45:33.650066",
+      "EventID": 4688,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.28",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:45:38.245244",
+      "EventID": 4624,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.50",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:45:44.771178",
+      "EventID": 4768,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.49",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:45:51.325366",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.17",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:45:52.396774",
+      "EventID": 4624,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.27",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:46:03.426742",
+      "EventID": 4634,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.13",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:46:11.529737",
+      "EventID": 4634,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.36",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:46:15.228105",
+      "EventID": 4768,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.22",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:46:23.996919",
+      "EventID": 4688,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.26",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:46:30.977325",
+      "EventID": 4624,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.14",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:46:36.579369",
+      "EventID": 4768,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.15",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:46:44.657062",
+      "EventID": 4634,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.42",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:46:45.684282",
+      "EventID": 4768,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.35",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:46:46.204395",
+      "EventID": 4768,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.12",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:46:48.104530",
+      "EventID": 4768,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.25",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:46:49.798064",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.44",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:47:00",
+      "EventID": 4624,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 3,
+      "_note": "Lateral movement to DC-CORP01"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:47:00.777517",
+      "EventID": 4634,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.34",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:47:07.313426",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.44",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:47:08.487685",
+      "EventID": 4634,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.24",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:47:10",
+      "EventID": 4648,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 3,
+      "_note": "Explicit credential use"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:47:11.059700",
+      "EventID": 4624,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.37",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:47:17.723272",
+      "EventID": 4768,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.10",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:47:19.176621",
+      "EventID": 4634,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.16",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:47:44.517570",
+      "EventID": 4624,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.20",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:47:45.721591",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.36",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:47:46.747079",
+      "EventID": 4624,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.50",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:47:50.220823",
+      "EventID": 4634,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.34",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:48:09.636262",
+      "EventID": 4624,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.41",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:48:20",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Users\\jdoe\\AppData\\Local\\Temp\\mimikatz.exe",
+      "_note": "CRITICAL: Mimikatz execution on DC"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:48:20.062358",
+      "EventID": 4688,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.38",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:48:21.117935",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.42",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:48:24.054678",
+      "EventID": 4624,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.33",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:48:34.718103",
+      "EventID": 4624,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.44",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:48:35",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Windows\\System32\\procdump.exe",
+      "_note": "LSASS memory dump via procdump"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:48:45.753799",
+      "EventID": 4768,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.45",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:48:47.064121",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.14",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:48:49.188052",
+      "EventID": 4634,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.12",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:48:50",
+      "EventID": 4776,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 3,
+      "_note": "NTLM credential reuse \u2014 Pass-the-Hash"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:48:53.202639",
+      "EventID": 4624,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.37",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:49:03.945789",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.18",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:49:05",
+      "EventID": 4776,
+      "TargetUserName": "administrator",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 3,
+      "_note": "Domain Admin credentials obtained and used"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:49:21.166530",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.22",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:49:30.342059",
+      "EventID": 4624,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.46",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:49:35.808043",
+      "EventID": 4688,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.41",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:50:05.544074",
+      "EventID": 4634,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.37",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:50:09.371448",
+      "EventID": 4624,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.13",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:50:21.807629",
+      "EventID": 4688,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.40",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:50:24.280336",
+      "EventID": 4624,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.45",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:50:26.914677",
+      "EventID": 4688,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.41",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:50:32.150283",
+      "EventID": 4624,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.22",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:50:34.283658",
+      "EventID": 4634,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.46",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:50:45.597790",
+      "EventID": 4634,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.28",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:50:50.237566",
+      "EventID": 4624,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.19",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:50:58.574084",
+      "EventID": 4624,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.23",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:50:59.459719",
+      "EventID": 4768,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.25",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:00",
+      "EventID": 4698,
+      "TargetUserName": "administrator",
+      "IpAddress": "192.168.1.99",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Windows\\System32\\schtasks.exe",
+      "_note": "Scheduled task created for persistence"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:02.374697",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.35",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:06.773870",
+      "EventID": 4624,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.34",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:07.471088",
+      "EventID": 4624,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.50",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:13.478937",
+      "EventID": 4688,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.21",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:14.618349",
+      "EventID": 4624,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.36",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:18.802235",
+      "EventID": 4768,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.19",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:20",
+      "EventID": 7045,
+      "TargetUserName": "administrator",
+      "IpAddress": "N/A",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": "N/A",
+      "ProcessName": "C:\\Windows\\System32\\svchost_update.exe",
+      "_note": "Malicious service installed \u2014 persistence mechanism"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:21.358272",
+      "EventID": 4634,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.50",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:27.358269",
+      "EventID": 4624,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.47",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:29.079199",
+      "EventID": 4688,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.29",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:34.282213",
+      "EventID": 4768,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.27",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:40",
+      "EventID": 5156,
+      "TargetUserName": "SYSTEM",
+      "IpAddress": "185.220.101.5",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": "N/A",
+      "_note": "Outbound C2 connection to known Tor exit node"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:51:59.838320",
+      "EventID": 4688,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.36",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:52:00",
+      "EventID": 5156,
+      "TargetUserName": "SYSTEM",
+      "IpAddress": "185.220.101.5",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": "N/A",
+      "_note": "Data exfiltration \u2014 sustained C2 beacon"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:52:03.071315",
+      "EventID": 4634,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.12",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:52:10.055452",
+      "EventID": 4768,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.42",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:52:28.050610",
+      "EventID": 4634,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.35",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:52:29.228642",
+      "EventID": 4624,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.29",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:52:30.108068",
+      "EventID": 4634,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.35",
+      "WorkstationName": "WS-DEV05",
+      "LogonType": 2,
+      "ProcessName": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:52:35.489626",
+      "EventID": 4768,
+      "TargetUserName": "jdoe",
+      "IpAddress": "192.168.1.23",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:52:36.193111",
+      "EventID": 4624,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.13",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:52:42.405542",
+      "EventID": 4634,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.29",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:52:44.012904",
+      "EventID": 4688,
+      "TargetUserName": "mwilson",
+      "IpAddress": "192.168.1.50",
+      "WorkstationName": "SERVER-FILE02",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:52:46.688446",
+      "EventID": 4634,
+      "TargetUserName": "tpatel",
+      "IpAddress": "192.168.1.11",
+      "WorkstationName": "WS-HR03",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:52:49.122278",
+      "EventID": 4768,
+      "TargetUserName": "agarcia",
+      "IpAddress": "192.168.1.10",
+      "WorkstationName": "DC-CORP01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\explorer.exe"
+    },
+    {
+      "TimeCreated": "2025-05-14T09:53:16.256089",
+      "EventID": 4634,
+      "TargetUserName": "slee",
+      "IpAddress": "192.168.1.41",
+      "WorkstationName": "WS-ACCT01",
+      "LogonType": 2,
+      "ProcessName": "C:\\Windows\\System32\\svchost.exe"
+    }
+  ]
+}

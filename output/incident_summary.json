@@ -1,0 +1,88 @@
+{
+  "total_events": 156,
+  "attack_phases": [
+    "Initial Access",
+    "Lateral Movement",
+    "Execution",
+    "discovery",
+    "Privilege Escalation",
+    "Credential Access",
+    "Persistence"
+  ],
+  "phase_count": 7,
+  "ioc_summary": {
+    "unique_ips": 41,
+    "unique_users": 6,
+    "unique_hosts": 5,
+    "malicious_procs": 6
+  },
+  "attack_duration": "0h 22m 44s",
+  "iocs": {
+    "ip_addresses": [
+      "192.168.1.22",
+      "192.168.1.49",
+      "192.168.1.36",
+      "192.168.1.19",
+      "192.168.1.47",
+      "192.168.1.25",
+      "192.168.1.33",
+      "192.168.1.15",
+      "192.168.1.29",
+      "192.168.1.50",
+      "192.168.1.17",
+      "192.168.1.34",
+      "192.168.1.45",
+      "192.168.1.26",
+      "192.168.1.12",
+      "192.168.1.48",
+      "185.220.101.5",
+      "192.168.1.38",
+      "192.168.1.39",
+      "192.168.1.44",
+      "192.168.1.37",
+      "192.168.1.13",
+      "192.168.1.35",
+      "192.168.1.24",
+      "192.168.1.20",
+      "192.168.1.40",
+      "192.168.1.16",
+      "192.168.1.41",
+      "192.168.1.30",
+      "192.168.1.21",
+      "192.168.1.28",
+      "192.168.1.18",
+      "192.168.1.31",
+      "192.168.1.27",
+      "192.168.1.14",
+      "192.168.1.42",
+      "192.168.1.32",
+      "192.168.1.46",
+      "192.168.1.43",
+      "192.168.1.23",
+      "192.168.1.99"
+    ],
+    "usernames": [
+      "slee",
+      "administrator",
+      "jdoe",
+      "agarcia",
+      "tpatel",
+      "mwilson"
+    ],
+    "hostnames": [
+      "DC-CORP01",
+      "WS-DEV05",
+      "SERVER-FILE02",
+      "WS-HR03",
+      "WS-ACCT01"
+    ],
+    "suspicious_processes": [
+      "C:\\Windows\\System32\\ipconfig.exe",
+      "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+      "C:\\Users\\jdoe\\AppData\\Local\\Temp\\mimikatz.exe",
+      "C:\\Windows\\System32\\whoami.exe",
+      "C:\\Windows\\System32\\net.exe",
+      "C:\\Windows\\System32\\procdump.exe"
+    ]
+  }
+}

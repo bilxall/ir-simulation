@@ -1,0 +1,157 @@
+timestamp,event_id,tactic,tactic_id,technique,technique_id,user,hostname,source_ip,process
+2025-05-14T09:30:00,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:30:08,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:30:13.041640,4624,Lateral Movement,TA0008,Remote Services,T1021,jdoe,WS-HR03,192.168.1.44,C:\Windows\explorer.exe
+2025-05-14T09:30:16,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:30:24,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:30:32,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:30:35.949796,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,SERVER-FILE02,192.168.1.34,C:\Windows\explorer.exe
+2025-05-14T09:30:40,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:30:45.695798,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,agarcia,WS-ACCT01,192.168.1.39,C:\Windows\explorer.exe
+2025-05-14T09:30:48,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:30:56,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:30:56.361393,4624,Lateral Movement,TA0008,Remote Services,T1021,mwilson,WS-ACCT01,192.168.1.22,C:\Windows\explorer.exe
+2025-05-14T09:31:01.721467,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,mwilson,WS-DEV05,192.168.1.50,C:\Windows\System32\svchost.exe
+2025-05-14T09:31:04,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:31:04.387356,4624,Lateral Movement,TA0008,Remote Services,T1021,agarcia,WS-DEV05,192.168.1.32,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:31:10.809915,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,mwilson,DC-CORP01,192.168.1.18,C:\Windows\System32\svchost.exe
+2025-05-14T09:31:12,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:31:20,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:31:28,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:31:35.929866,4624,Lateral Movement,TA0008,Remote Services,T1021,mwilson,WS-ACCT01,192.168.1.35,C:\Windows\explorer.exe
+2025-05-14T09:31:36,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:31:44,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:31:52,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:31:52.441449,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,WS-DEV05,192.168.1.34,C:\Windows\explorer.exe
+2025-05-14T09:32:00,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:32:08,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:32:16,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:32:24,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:32:31.333877,4624,Lateral Movement,TA0008,Remote Services,T1021,tpatel,WS-HR03,192.168.1.24,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:32:32,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:32:40,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:32:48,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:32:54.095121,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,tpatel,DC-CORP01,192.168.1.27,C:\Windows\explorer.exe
+2025-05-14T09:32:56,4625,Initial Access,TA0001,Brute Force,T1110,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:32:56.744778,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-ACCT01,192.168.1.38,C:\Windows\explorer.exe
+2025-05-14T09:33:10,4624,Lateral Movement,TA0008,Remote Services,T1021,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:33:28.876618,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-ACCT01,192.168.1.25,C:\Windows\explorer.exe
+2025-05-14T09:33:37.671300,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,SERVER-FILE02,192.168.1.15,C:\Windows\System32\svchost.exe
+2025-05-14T09:33:40.845565,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,WS-ACCT01,192.168.1.43,C:\Windows\explorer.exe
+2025-05-14T09:33:52.291905,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,WS-DEV05,192.168.1.46,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:34:11.218161,4624,Lateral Movement,TA0008,Remote Services,T1021,slee,WS-DEV05,192.168.1.18,C:\Windows\System32\svchost.exe
+2025-05-14T09:34:18.109139,4624,Lateral Movement,TA0008,Remote Services,T1021,agarcia,WS-ACCT01,192.168.1.40,C:\Windows\System32\svchost.exe
+2025-05-14T09:34:38.475542,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,mwilson,DC-CORP01,192.168.1.44,C:\Windows\System32\svchost.exe
+2025-05-14T09:34:56.967790,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,agarcia,DC-CORP01,192.168.1.27,C:\Windows\explorer.exe
+2025-05-14T09:35:10,4688,discovery,N/A,System Owner/User Discovery,T1033,jdoe,WS-ACCT01,192.168.1.99,C:\Windows\System32\whoami.exe
+2025-05-14T09:35:26.793329,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,SERVER-FILE02,192.168.1.22,C:\Windows\System32\svchost.exe
+2025-05-14T09:35:28.678340,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,mwilson,SERVER-FILE02,192.168.1.15,C:\Windows\System32\svchost.exe
+2025-05-14T09:35:32.087983,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,WS-DEV05,192.168.1.28,C:\Windows\System32\svchost.exe
+2025-05-14T09:35:40,4688,discovery,N/A,System Network Configuration,T1016,jdoe,WS-ACCT01,192.168.1.99,C:\Windows\System32\ipconfig.exe
+2025-05-14T09:35:44.701487,4624,Lateral Movement,TA0008,Remote Services,T1021,slee,SERVER-FILE02,192.168.1.15,C:\Windows\explorer.exe
+2025-05-14T09:35:50.137514,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,mwilson,SERVER-FILE02,192.168.1.34,C:\Windows\System32\svchost.exe
+2025-05-14T09:36:04.218839,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,mwilson,WS-DEV05,192.168.1.39,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:36:10,4688,discovery,N/A,Account Discovery,T1087,jdoe,WS-ACCT01,192.168.1.99,C:\Windows\System32\net.exe
+2025-05-14T09:36:11.280581,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-DEV05,192.168.1.25,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:36:29.163044,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,mwilson,WS-DEV05,192.168.1.33,C:\Windows\System32\svchost.exe
+2025-05-14T09:36:35.974577,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,SERVER-FILE02,192.168.1.47,C:\Windows\System32\svchost.exe
+2025-05-14T09:36:36.198185,4624,Lateral Movement,TA0008,Remote Services,T1021,mwilson,WS-HR03,192.168.1.28,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:36:40,4688,discovery,N/A,Account Discovery,T1087,jdoe,WS-ACCT01,192.168.1.99,C:\Windows\System32\net.exe
+2025-05-14T09:37:10,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-ACCT01,192.168.1.99,C:\Windows\System32\nltest.exe
+2025-05-14T09:37:20.324020,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,DC-CORP01,192.168.1.35,C:\Windows\System32\svchost.exe
+2025-05-14T09:37:31.250217,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-HR03,192.168.1.15,C:\Windows\explorer.exe
+2025-05-14T09:37:39.566732,4624,Lateral Movement,TA0008,Remote Services,T1021,agarcia,DC-CORP01,192.168.1.32,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:37:40,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-ACCT01,192.168.1.99,C:\Windows\System32\ping.exe
+2025-05-14T09:37:46.631751,4624,Lateral Movement,TA0008,Remote Services,T1021,mwilson,SERVER-FILE02,192.168.1.31,C:\Windows\explorer.exe
+2025-05-14T09:37:55.023648,4624,Lateral Movement,TA0008,Remote Services,T1021,mwilson,WS-HR03,192.168.1.22,C:\Windows\explorer.exe
+2025-05-14T09:38:03.961956,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,tpatel,DC-CORP01,192.168.1.48,C:\Windows\System32\svchost.exe
+2025-05-14T09:38:10,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-ACCT01,192.168.1.99,C:\Windows\System32\tasklist.exe
+2025-05-14T09:38:22.571133,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,WS-ACCT01,192.168.1.26,C:\Windows\explorer.exe
+2025-05-14T09:38:38.799227,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,SERVER-FILE02,192.168.1.36,C:\Windows\System32\svchost.exe
+2025-05-14T09:38:40,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-ACCT01,192.168.1.99,C:\Windows\System32\systeminfo.exe
+2025-05-14T09:38:48.094076,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,mwilson,DC-CORP01,192.168.1.25,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:38:50.585026,4624,Lateral Movement,TA0008,Remote Services,T1021,tpatel,WS-HR03,192.168.1.30,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:39:20.990419,4624,Lateral Movement,TA0008,Remote Services,T1021,slee,WS-ACCT01,192.168.1.50,C:\Windows\System32\svchost.exe
+2025-05-14T09:39:28.505236,4624,Lateral Movement,TA0008,Remote Services,T1021,agarcia,WS-HR03,192.168.1.28,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:39:31.362240,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-HR03,192.168.1.33,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:40:00,4672,Privilege Escalation,TA0004,Valid Accounts,T1078,jdoe,WS-ACCT01,192.168.1.99,N/A
+2025-05-14T09:40:06.932762,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,tpatel,SERVER-FILE02,192.168.1.19,C:\Windows\System32\svchost.exe
+2025-05-14T09:40:09.804290,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,agarcia,WS-ACCT01,192.168.1.25,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:40:15.821631,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,mwilson,WS-DEV05,192.168.1.27,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:40:18.421697,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,SERVER-FILE02,192.168.1.29,C:\Windows\explorer.exe
+2025-05-14T09:40:20,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-ACCT01,192.168.1.99,C:\Windows\System32\cmd.exe
+2025-05-14T09:40:36.700439,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,WS-DEV05,192.168.1.34,C:\Windows\System32\svchost.exe
+2025-05-14T09:40:42.392594,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,mwilson,DC-CORP01,192.168.1.25,C:\Windows\explorer.exe
+2025-05-14T09:40:43.194832,4624,Lateral Movement,TA0008,Remote Services,T1021,tpatel,DC-CORP01,192.168.1.15,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:40:50,4688,Execution,TA0002,PowerShell,T1059.001,jdoe,WS-ACCT01,192.168.1.99,C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+2025-05-14T09:40:51.047577,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,agarcia,DC-CORP01,192.168.1.20,C:\Windows\explorer.exe
+2025-05-14T09:40:57.286841,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,agarcia,SERVER-FILE02,192.168.1.49,C:\Windows\explorer.exe
+2025-05-14T09:40:58.429571,4624,Lateral Movement,TA0008,Remote Services,T1021,agarcia,WS-ACCT01,192.168.1.24,C:\Windows\explorer.exe
+2025-05-14T09:41:20.386649,4624,Lateral Movement,TA0008,Remote Services,T1021,slee,WS-HR03,192.168.1.18,C:\Windows\explorer.exe
+2025-05-14T09:41:31.313307,4624,Lateral Movement,TA0008,Remote Services,T1021,slee,SERVER-FILE02,192.168.1.12,C:\Windows\explorer.exe
+2025-05-14T09:42:40,4624,Lateral Movement,TA0008,Remote Services,T1021,jdoe,WS-HR03,192.168.1.99,N/A
+2025-05-14T09:42:48.907495,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,tpatel,WS-ACCT01,192.168.1.41,C:\Windows\System32\svchost.exe
+2025-05-14T09:42:50,4648,Lateral Movement,TA0008,SMB/Windows Admin Shares,T1021.002,jdoe,WS-HR03,192.168.1.99,N/A
+2025-05-14T09:42:53.151973,4624,Lateral Movement,TA0008,Remote Services,T1021,mwilson,SERVER-FILE02,192.168.1.17,C:\Windows\System32\svchost.exe
+2025-05-14T09:42:54.862137,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,tpatel,WS-DEV05,192.168.1.45,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:43:32.825627,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,DC-CORP01,192.168.1.16,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:43:37.141205,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,agarcia,WS-DEV05,192.168.1.23,C:\Windows\System32\svchost.exe
+2025-05-14T09:44:09.890997,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,mwilson,WS-HR03,192.168.1.50,C:\Windows\explorer.exe
+2025-05-14T09:44:13.483277,4624,Lateral Movement,TA0008,Remote Services,T1021,mwilson,WS-HR03,192.168.1.50,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:44:15.783562,4624,Lateral Movement,TA0008,Remote Services,T1021,tpatel,DC-CORP01,192.168.1.36,C:\Windows\System32\svchost.exe
+2025-05-14T09:44:40,4624,Lateral Movement,TA0008,Remote Services,T1021,jdoe,SERVER-FILE02,192.168.1.99,N/A
+2025-05-14T09:44:50,4648,Lateral Movement,TA0008,SMB/Windows Admin Shares,T1021.002,jdoe,SERVER-FILE02,192.168.1.99,N/A
+2025-05-14T09:44:55.197518,4624,Lateral Movement,TA0008,Remote Services,T1021,agarcia,WS-HR03,192.168.1.25,C:\Windows\System32\svchost.exe
+2025-05-14T09:45:13.002852,4624,Lateral Movement,TA0008,Remote Services,T1021,jdoe,WS-HR03,192.168.1.25,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:45:18.481216,4624,Lateral Movement,TA0008,Remote Services,T1021,jdoe,WS-HR03,192.168.1.37,C:\Windows\System32\svchost.exe
+2025-05-14T09:45:25.768646,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-ACCT01,192.168.1.24,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:45:29.395371,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-DEV05,192.168.1.25,C:\Windows\System32\svchost.exe
+2025-05-14T09:45:33.650066,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,tpatel,DC-CORP01,192.168.1.28,C:\Windows\System32\svchost.exe
+2025-05-14T09:45:38.245244,4624,Lateral Movement,TA0008,Remote Services,T1021,slee,WS-HR03,192.168.1.50,C:\Windows\explorer.exe
+2025-05-14T09:45:51.325366,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-DEV05,192.168.1.17,C:\Windows\System32\svchost.exe
+2025-05-14T09:45:52.396774,4624,Lateral Movement,TA0008,Remote Services,T1021,slee,WS-DEV05,192.168.1.27,C:\Windows\System32\svchost.exe
+2025-05-14T09:46:23.996919,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,agarcia,WS-HR03,192.168.1.26,C:\Windows\System32\svchost.exe
+2025-05-14T09:46:30.977325,4624,Lateral Movement,TA0008,Remote Services,T1021,mwilson,WS-ACCT01,192.168.1.14,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:46:49.798064,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-HR03,192.168.1.44,C:\Windows\System32\svchost.exe
+2025-05-14T09:47:00,4624,Lateral Movement,TA0008,Remote Services,T1021,jdoe,DC-CORP01,192.168.1.99,N/A
+2025-05-14T09:47:07.313426,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,SERVER-FILE02,192.168.1.44,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:47:10,4648,Lateral Movement,TA0008,SMB/Windows Admin Shares,T1021.002,jdoe,DC-CORP01,192.168.1.99,N/A
+2025-05-14T09:47:11.059700,4624,Lateral Movement,TA0008,Remote Services,T1021,slee,WS-ACCT01,192.168.1.37,C:\Windows\System32\svchost.exe
+2025-05-14T09:47:44.517570,4624,Lateral Movement,TA0008,Remote Services,T1021,tpatel,WS-DEV05,192.168.1.20,C:\Windows\System32\svchost.exe
+2025-05-14T09:47:46.747079,4624,Lateral Movement,TA0008,Remote Services,T1021,agarcia,DC-CORP01,192.168.1.50,C:\Windows\explorer.exe
+2025-05-14T09:48:09.636262,4624,Lateral Movement,TA0008,Remote Services,T1021,slee,WS-DEV05,192.168.1.41,C:\Windows\System32\svchost.exe
+2025-05-14T09:48:20,4688,Credential Access,TA0006,OS Credential Dumping,T1003,jdoe,DC-CORP01,192.168.1.99,C:\Users\jdoe\AppData\Local\Temp\mimikatz.exe
+2025-05-14T09:48:20.062358,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,tpatel,SERVER-FILE02,192.168.1.38,C:\Windows\explorer.exe
+2025-05-14T09:48:21.117935,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,WS-DEV05,192.168.1.42,C:\Windows\System32\svchost.exe
+2025-05-14T09:48:24.054678,4624,Lateral Movement,TA0008,Remote Services,T1021,slee,WS-HR03,192.168.1.33,C:\Windows\System32\svchost.exe
+2025-05-14T09:48:34.718103,4624,Lateral Movement,TA0008,Remote Services,T1021,agarcia,SERVER-FILE02,192.168.1.44,C:\Windows\explorer.exe
+2025-05-14T09:48:35,4688,Credential Access,TA0006,LSASS Memory,T1003.001,jdoe,DC-CORP01,192.168.1.99,C:\Windows\System32\procdump.exe
+2025-05-14T09:48:50,4776,Credential Access,TA0006,Pass the Hash,T1550.002,jdoe,DC-CORP01,192.168.1.99,N/A
+2025-05-14T09:48:53.202639,4624,Lateral Movement,TA0008,Remote Services,T1021,mwilson,WS-DEV05,192.168.1.37,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:49:03.945789,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-DEV05,192.168.1.18,C:\Windows\System32\svchost.exe
+2025-05-14T09:49:05,4776,Credential Access,TA0006,Pass the Hash,T1550.002,administrator,DC-CORP01,192.168.1.99,N/A
+2025-05-14T09:49:21.166530,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,WS-ACCT01,192.168.1.22,C:\Windows\System32\svchost.exe
+2025-05-14T09:49:30.342059,4624,Lateral Movement,TA0008,Remote Services,T1021,agarcia,WS-ACCT01,192.168.1.46,C:\Windows\System32\svchost.exe
+2025-05-14T09:49:35.808043,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,slee,WS-HR03,192.168.1.41,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:50:09.371448,4624,Lateral Movement,TA0008,Remote Services,T1021,jdoe,SERVER-FILE02,192.168.1.13,C:\Windows\explorer.exe
+2025-05-14T09:50:21.807629,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,tpatel,SERVER-FILE02,192.168.1.40,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:50:24.280336,4624,Lateral Movement,TA0008,Remote Services,T1021,tpatel,WS-ACCT01,192.168.1.45,C:\Windows\System32\svchost.exe
+2025-05-14T09:50:26.914677,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,mwilson,SERVER-FILE02,192.168.1.41,C:\Windows\explorer.exe
+2025-05-14T09:50:32.150283,4624,Lateral Movement,TA0008,Remote Services,T1021,slee,WS-ACCT01,192.168.1.22,C:\Windows\System32\svchost.exe
+2025-05-14T09:50:50.237566,4624,Lateral Movement,TA0008,Remote Services,T1021,mwilson,WS-HR03,192.168.1.19,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:50:58.574084,4624,Lateral Movement,TA0008,Remote Services,T1021,agarcia,WS-HR03,192.168.1.23,C:\Windows\explorer.exe
+2025-05-14T09:51:00,4698,Persistence,TA0003,Scheduled Task/Job,TA0003,administrator,DC-CORP01,192.168.1.99,C:\Windows\System32\schtasks.exe
+2025-05-14T09:51:02.374697,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,WS-DEV05,192.168.1.35,C:\Windows\System32\svchost.exe
+2025-05-14T09:51:06.773870,4624,Lateral Movement,TA0008,Remote Services,T1021,slee,SERVER-FILE02,192.168.1.34,C:\Windows\System32\svchost.exe
+2025-05-14T09:51:07.471088,4624,Lateral Movement,TA0008,Remote Services,T1021,jdoe,SERVER-FILE02,192.168.1.50,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:51:13.478937,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,tpatel,WS-HR03,192.168.1.21,C:\Windows\System32\svchost.exe
+2025-05-14T09:51:14.618349,4624,Lateral Movement,TA0008,Remote Services,T1021,mwilson,WS-HR03,192.168.1.36,C:\Windows\System32\svchost.exe
+2025-05-14T09:51:20,7045,Persistence,TA0003,Windows Service,T1543.003,administrator,DC-CORP01,N/A,C:\Windows\System32\svchost_update.exe
+2025-05-14T09:51:27.358269,4624,Lateral Movement,TA0008,Remote Services,T1021,tpatel,DC-CORP01,192.168.1.47,C:\Windows\explorer.exe
+2025-05-14T09:51:29.079199,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,jdoe,DC-CORP01,192.168.1.29,C:\Program Files\Google\Chrome\Application\chrome.exe
+2025-05-14T09:51:40,5156,Lateral Movement,TA0008,Allowed Network Connection,T1021,SYSTEM,DC-CORP01,185.220.101.5,N/A
+2025-05-14T09:51:59.838320,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,tpatel,DC-CORP01,192.168.1.36,C:\Windows\explorer.exe
+2025-05-14T09:52:00,5156,Lateral Movement,TA0008,Allowed Network Connection,T1021,SYSTEM,DC-CORP01,185.220.101.5,N/A
+2025-05-14T09:52:29.228642,4624,Lateral Movement,TA0008,Remote Services,T1021,mwilson,WS-ACCT01,192.168.1.29,C:\Windows\explorer.exe
+2025-05-14T09:52:36.193111,4624,Lateral Movement,TA0008,Remote Services,T1021,agarcia,WS-ACCT01,192.168.1.13,C:\Windows\explorer.exe
+2025-05-14T09:52:44.012904,4688,Execution,TA0002,Command and Scripting Interpreter,T1059,mwilson,SERVER-FILE02,192.168.1.50,C:\Windows\System32\svchost.exe

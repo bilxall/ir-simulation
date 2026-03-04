@@ -1,0 +1,201 @@
+{
+  "ipv4": {
+    "192.168.1.99": {
+      "source": "incident_events.json",
+      "context": "Internal attacker pivot host",
+      "threat_intel": "Internal attacker pivot host",
+      "enriched": true
+    },
+    "192.168.1.39": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.44": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.34": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.22": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.50": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.32": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.18": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.35": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.41": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.25": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.26": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.48": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.37": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.19": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.24": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.27": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.38": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.40": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.42": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.21": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.17": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.15": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.43": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.46": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.49": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.29": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.47": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.30": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.28": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.31": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.33": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.10": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.16": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.11": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.13": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.36": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.12": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.45": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.20": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.23": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "192.168.1.14": {
+      "source": "incident_events.json",
+      "context": "observed in logs"
+    },
+    "185.220.101.5": {
+      "source": "incident_events.json",
+      "context": "Known Tor exit node",
+      "threat_intel": "Known Tor exit node",
+      "enriched": true
+    }
+  },
+  "username": {
+    "jdoe": {
+      "source": "incident_events.json"
+    },
+    "agarcia": {
+      "source": "incident_events.json"
+    },
+    "slee": {
+      "source": "incident_events.json"
+    },
+    "mwilson": {
+      "source": "incident_events.json"
+    },
+    "tpatel": {
+      "source": "incident_events.json"
+    },
+    "administrator": {
+      "source": "incident_events.json"
+    }
+  },
+  "malicious_process": {}
+}
